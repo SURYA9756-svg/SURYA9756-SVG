@@ -22,7 +22,7 @@
 ###  My Goal
 To become a skilled Data Scientist by continuously learning, building projects, and exploring new technologies.
 
-### 📫 Let's Connect
+###  Let's Connect
 I'm always eager to learn, collaborate, and work on exciting data-driven projects!
 
-✨ *Learning today, building tomorrow.*
+ *Learning today, building tomorrow.*
